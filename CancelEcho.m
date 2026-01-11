@@ -1,15 +1,7 @@
 clc;
 close all;
 clear all;
-%% UNIVERSIDAD DE LAS FUERZAS ARMADAS
-% NRC: 9979
-% FECHA: 07-03-2023
-% DOCENTE: ING. CARLOS PAUL BERNAL OÑATE
-% INTEGRANTES: 
-%            AGUIAR CAROLINA
-%            BARAHONA BIANCO
-%            CANGO DIEGO
-%                                                          TRABAJO PARCIAL 3 
+
 %% Capturar 120 segundos de una señal 
 % Definir parámetros
 fs = 22050; % Frecuencia de muestreo
@@ -222,4 +214,5 @@ cost = Ns*(4*M^2 + 4*M + 1)
 %% Resultado
 pause(dur + 1)
 disp('Reproduciendo señal filtrada...');
+
 sound(y, fs)
